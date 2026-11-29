@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Session Guard",
+  "version": "1.0.0",
+  "description": "Limits a selected site’s network connections to reduce the risk of session data leaks.",
+  "minimum_chrome_version": "103",
+  "permissions": [
+    "declarativeNetRequest"
+  ],
+  "incognito": "not_allowed",
+  "action": {
+    "default_title": "Session Guard",
+    "default_popup": "panel.html"
+  }
+}
