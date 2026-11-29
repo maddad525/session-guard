@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Session Guard</title>
+  <link rel="stylesheet" href="panel.css">
+  <script type="module" src="panel.mjs"></script>
+</head>
+<body>
+  <main>
+    <h1>Session Guard</h1>
+    <p id="state" role="status">Checking protection status…</p>
+    <form id="policy">
+      <fieldset disabled>
+        <label for="domain">Protected domain</label>
+        <input id="domain" required maxlength="253" placeholder="panel.example"
+          spellcheck="false" autocapitalize="none" autocomplete="off">
+        <label for="exceptions">Trusted domains <small>(optional)</small></label>
+        <textarea id="exceptions" rows="3" maxlength="6400" spellcheck="false"
+          autocapitalize="none" autocomplete="off" aria-describedby="hint"></textarea>
+        <p id="hint">Separate domains with commas or new lines. Rules also cover subdomains.</p>
+        <div class="actions">
+          <button type="submit">Save protection</button>
+          <button id="disable" type="button" disabled>Disable</button>
+        </div>
+      </fieldset>
+    </form>
+    <p id="message" role="status"></p>
+  </main>
+</body>
+</html>

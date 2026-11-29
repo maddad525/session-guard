@@ -1,0 +1,36 @@
+:root {
+  color-scheme: light dark;
+  font: 14px/1.5 system-ui, sans-serif;
+  background: Canvas;
+  color: CanvasText;
+}
+* { box-sizing: border-box; }
+body { margin: 0; inline-size: 360px; max-inline-size: 100%; }
+main { padding: 18px 20px; }
+h1 { font-size: 1.55rem; margin: 0; }
+#state { margin: 8px 0 18px; overflow-wrap: anywhere; }
+fieldset { padding: 0; border: 0; margin: 0; min-inline-size: 0; }
+label { display: block; margin: 0 0 5px; font-weight: 650; }
+small { font-weight: 400; }
+input, textarea, button {
+  font: inherit;
+  border-radius: 7px;
+  border: 1px solid GrayText;
+  padding: 7px 10px;
+}
+input, textarea {
+  display: block;
+  inline-size: 100%;
+  background: Field;
+  color: FieldText;
+}
+input { margin-bottom: 14px; }
+textarea { resize: vertical; }
+#hint { font-size: 0.88rem; margin: 6px 0 16px; }
+.actions { display: flex; flex-wrap: wrap; gap: 8px; }
+button { min-block-size: 36px; cursor: pointer; }
+button[type=submit]:enabled { background: #1b584d; color: white; border-color: #1b584d; }
+button:disabled { cursor: default; }
+:focus-visible { outline: 2px solid Highlight; outline-offset: 2px; }
+#message { margin: 10px 0 0; }
+#message:empty { margin: 0; }
